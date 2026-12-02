@@ -1,0 +1,29 @@
+# Secrets
+.env
+*.key
+*token*
+credentials*
+
+# Personal documents
+Unterlagen/
+*.pdf
+*.docx
+*.jpg
+*.png
+!docs/*.png
+
+# Real data
+tracker*.xlsx
+tracker*.csv
+*.xlsx
+
+# Course material and generated videos
+*.mp4
+*.mov
+course-material/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+__pycache__/
