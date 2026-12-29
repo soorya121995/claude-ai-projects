@@ -4,7 +4,7 @@
 
 Sources searched on every run:
 
-1. LinkedIn Jobs (Germany, target titles, last 7 days)
+1. LinkedIn Jobs (Germany, target titles, newest first)
 2. LinkedIn job-alert emails
 3. StepStone, Indeed DE, Xing
 4. Arbeitsagentur Jobsuche, Arbeitnow
@@ -37,7 +37,7 @@ A job is approved when I say so in chat, mark it approved in the tracker, or sav
 
 ## 5. Apply
 
-Prefer LinkedIn Easy Apply, otherwise the company portal. Forms are filled from the standing answers, the review page is checked before submitting, and large documents are attached by me.
+Prefer LinkedIn Easy Apply, otherwise the company portal. Forms are filled from the standing answers, the review page is checked before submitting, and the agent attaches the files. I help if an upload fails.
 
 **The agent stops and asks me when:**
 

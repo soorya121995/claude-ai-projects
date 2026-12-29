@@ -13,14 +13,14 @@ Search  ->  Score  ->  Shortlist  ->  [ I approve ]  ->  Draft  ->  Apply  ->  T
 ```
 
 1. **Search** across several sources in German and English, then deduplicate against the tracker.
-2. **Verify** that each posting is still live before it is shortlisted (closed or older than 30 days is skipped; missing details are marked "not stated").
+2. **Verify** that each posting is still live before it is shortlisted (closed postings are skipped, and only jobs posted today or yesterday are kept, on Mondays since Friday; missing details are marked "not stated").
 3. **Score** 1 to 5 with a fixed weighting: skills overlap 40%, seniority fit 20%, location and work model 15%, industry and employer 15%, language 10%. Each score has a one-line justification, two matching points and one honest gap.
 4. **Approve:** I approve jobs in chat or by marking them in the tracker. The agent never applies to anything I have not approved.
 5. **Draft** a one-page tailored cover letter in the posting's language, using only facts from my own CV and reference documents.
 6. **Apply** through the portal, filling forms from a list of standing answers. If a question is not covered, a login, CAPTCHA or payment is required, or the posting changed, the agent stops and asks me.
 7. **Track** every job in a spreadsheet with a status dropdown, and sort application emails into one Gmail label.
 
-Full details: [docs/workflow.md](docs/workflow.md)
+Full details: [docs/workflow.md](docs/workflow.md) and [how it is built with Claude Code](docs/claude-code-build.md).
 
 ## Safety rules built into the agent
 
@@ -49,7 +49,7 @@ One spreadsheet is the source of truth. Columns and statuses are in [config/trac
 
 ## Tech
 
-Claude (with connectors and scheduled tasks), browser automation, Google Sheets, Gmail, Python.
+Claude and Claude Code (connectors, scheduled tasks, hooks), n8n, Node.js, browser automation, Google Sheets, Gmail, Python.
 
 ## Demo
 

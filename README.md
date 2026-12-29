@@ -1,6 +1,6 @@
 # Claude AI Projects
 
-Practical automation projects built with Claude while completing the **Claude 101** course on Claude Academy.
+Practical automation projects built with Claude and Claude Code. I have completed the **Claude 101** and **Claude Code 101** courses.
 I am an automotive software engineer (embedded systems, MATLAB/Simulink, AUTOSAR, Python) based in Munich. These projects apply the same engineering habits I use at work (clear requirements, traceable data, human sign-off on critical steps) to everyday AI-assisted workflows.
 
 ## Projects
